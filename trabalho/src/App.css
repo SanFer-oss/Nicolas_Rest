@@ -1,0 +1,73 @@
+body {
+  width: 100%;
+  margin: 0;
+  font-family: "Poppins", sans-serif;
+  background-color: #121212;
+  color: #fff;
+}
+
+
+.home-container {
+  width: 100%;
+  padding: 2rem;
+  max-width: 100%;
+  margin: 0 auto;
+}
+
+.cats-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 1.5rem;
+  margin: 2rem 0;
+}
+
+.cat-card {
+  background: #1e1e1e;
+  border-radius: 12px;
+  padding: 1rem;
+  transition: 0.3s;
+}
+
+.cat-card:hover {
+  background: #2a2a2a;
+}
+
+.cat-card img {
+  width: 100%;
+  border-radius: 10px;
+  margin-bottom: 10px;
+}
+
+.cat-card button {
+  margin-top: 50px;
+  margin-left: 50px;
+  background-color: #ff4081;
+  border: none;
+  color: white;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.cat-card button:hover {
+  background-color: #ff6fa3;
+}
+
+.refresh-btn {
+  margin-top: 1rem;
+  padding: 10px 20px;
+  background-color: #03a9f4;
+  border: none;
+  border-radius: 10px;
+  color: white;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+.refresh-btn:hover {
+  background-color: #29b6f6;
+}
+
+.loader {
+  font-size: 18px;
+  margin-top: 2rem;
+}
